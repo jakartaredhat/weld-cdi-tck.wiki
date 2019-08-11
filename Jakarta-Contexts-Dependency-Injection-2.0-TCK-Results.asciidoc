@@ -46,4 +46,9 @@ Tests run: 33, Failures: 0, Errors: 0, Skipped: 0
 ----
 
 ### Full Test Output
-The full output of the setup/run of the TCK tests can be found https://github.com/jakartaredhat/weld-cdi-tck/wiki/Full-TCK-Results[here]
+The full output of the setup/run of the TCK tests can be downloaded via the
+following links:
+
+* link:files/CDI_TCK_results.pdf[PDF]
+* link:files/CDI_TCK_results.rtf[RTF]
+* link:files/CDI_TCK_results.txt[TXT]

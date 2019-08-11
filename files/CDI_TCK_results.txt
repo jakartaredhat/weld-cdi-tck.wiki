@@ -1,7 +1,3 @@
-This page shows the full output of the weld-cdi-tck/{setup.sh,run.sh} output.
-
-[source,bash]
-----
 starksm@weld-cdi-tck>bash setup.sh 
 --2019-08-11 12:18:54--  http://download.eclipse.org/ee4j/cdi/cdi-tck-2.0.6-dist.zip
 Resolving download.eclipse.org (download.eclipse.org)... 198.41.30.199
@@ -10221,4 +10217,5 @@ Tests run: 33, Failures: 0, Errors: 0, Skipped: 0
 [INFO] Total time:  31.343 s
 [INFO] Finished at: 2019-08-11T12:31:45-07:00
 [INFO] ------------------------------------------------------------------------
-----
+/tmp/weld-cdi-tck
+starksm@weld-cdi-tck>
