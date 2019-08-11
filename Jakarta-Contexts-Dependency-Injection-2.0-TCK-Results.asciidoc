@@ -1,0 +1,49 @@
+## Compatibility Certification Information
+
+- [*] Organization Name ("Organization") and, if applicable, URL+
+  Red Hat, Inc., http://redhat.com
+- [*] Product Name, Version and download URL (if applicable)+
+Weld 3.1.1.Final, https://weld.cdi-spec.org/download/
+- [*] Specification Name, Version and download URL+
+ Jakarta Contexts Dependency Injection 2.0
+- [*] TCK Version, digital SHA-256l fingerprint and download URL+
+http://download.eclipse.org/ee4j/cdi/cdi-tck-2.0.6-dist.zip, 70354df67a6710a480d7e79cdc9ddd959248bb460e83c8050aeda3ecdfcd58bb
+- [*] Public URL of TCK Results Summary+
+https://github.com/jakartaredhat/weld-cdi-tck/wiki
+- [*] Java runtime used to run the implementation+
+Oracle Runtime Environment
+java version "1.8.0_211"
+Java(TM) SE Runtime Environment (build 1.8.0_211-b12)
+Java HotSpot(TM) 64-Bit Server VM (build 25.211-b12, mixed mode)
+- [*] Summary of the information for the certification environment, operating system, cloud,+
+Think pad, 18.04.1-Ubuntu
+- [*] By checking this box I acknowledge that I accept the terms of the [EFTL](https://www.eclipse.org/legal/tck.php).
+- [*] By checking this box I attest that all TCK requirements have been met, including any compatibility rules.
+
+## Jakarta Dependency Injection TCK 1.0, Weld 3.1.1.Final
+[source,bash]
+----
+Tests run: 1246, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 23.182 sec - in TestSuite
+
+Results :
+
+Tests run: 1246, Failures: 0, Errors: 0, Skipped: 0
+...
+
+Tests run: 1807, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 569.807 sec - in TestSuite
+
+Results :
+
+Tests run: 1807, Failures: 0, Errors: 0, Skipped: 0
+
+...
+
+Tests run: 33, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 25.219 sec - in TestSuite
+
+Results :
+
+Tests run: 33, Failures: 0, Errors: 0, Skipped: 0
+____
+
+### Full Test Output
+The full output of the setup/run of the TCK tests can be found here
