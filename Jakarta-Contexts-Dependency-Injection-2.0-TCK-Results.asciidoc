@@ -46,4 +46,4 @@ Tests run: 33, Failures: 0, Errors: 0, Skipped: 0
 ____
 
 ### Full Test Output
-The full output of the setup/run of the TCK tests can be found here
+The full output of the setup/run of the TCK tests can be found https://github.com/jakartaredhat/weld-cdi-tck/wiki/Jakarta-Contexts-Dependency-Injection-2.0-TCK-Results[here]
