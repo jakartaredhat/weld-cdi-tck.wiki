@@ -7,7 +7,7 @@ Weld 3.1.1.Final, https://weld.cdi-spec.org/download/
 - [*] Specification Name, Version and download URL+
  Jakarta Contexts Dependency Injection 2.0
 - [*] TCK Version, digital SHA-256l fingerprint and download URL+
-http://download.eclipse.org/ee4j/cdi/cdi-tck-2.0.6-dist.zip, 75e969a7a3b3c77332154a2008309aad821a923d8684139242048a7640762808
+http://download.eclipse.org/jakartaee/cdi/2.0/cdi-tck-2.0.6-dist.zip, 75e969a7a3b3c77332154a2008309aad821a923d8684139242048a7640762808
 - [*] Public URL of TCK Results Summary+
 https://github.com/jakartaredhat/weld-cdi-tck/wiki
 - [*] Java runtime used to run the implementation+
